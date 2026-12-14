@@ -1,12 +1,12 @@
 # Speak Practice Kit
 
-[中文首页](../README.md) · [Panel screenshots](cases.md) · [Model card](../models/README.md) · [Privacy](../SECURITY.md)
+[English (Root)](../README.en.md) · [中文首页](../README.md) · [**Live Panel Preview**](https://lounthinker-hash.github.io/speak-practice-kit/browser/preview.html) · [Panel screenshots](cases.md) · [Model card](../models/README.md) · [Privacy](../SECURITY.md)
 
-Generate English practice lines locally, check transcripts and rehearse short conversations. The optional Edge and Chrome panel works with a Windows virtual audio cable. Start with the offline preview if you only want to see the controls.
+Generate English practice lines locally with Qwen3-TTS (rank-4 LoRA adapter), check transcripts offline with Whisper/Vosk, and rehearse short conversations. The optional Edge and Chrome panel works with a Windows virtual audio cable. Start with the online or offline preview if you only want to see the controls.
 
 ## Try the panel
 
-Open [browser/preview.html](../browser/preview.html) from the extracted source or panel zip. No login, model, network access or microphone is needed. The four buttons check progress, start or resume, pause, and collapse the panel. The offline preview uses five simulated steps.
+Open [**Live Panel Preview**](https://lounthinker-hash.github.io/speak-practice-kit/browser/preview.html), or open [browser/preview.html](../browser/preview.html) from the extracted source or panel zip. No login, model, network access or microphone is needed. The four buttons check progress, start or resume, pause, and collapse the panel. The preview uses five simulated steps.
 
 For an authorized environment, load the unpacked `browser` directory in Edge or Chrome. The extension uses the active tab only after a toolbar click. The current site adapter targets the Chinese practice list and AI companion homepage. Use synthetic audio only when the platform and instructor explicitly allow it. Never present generated speech as a live performance.
 
