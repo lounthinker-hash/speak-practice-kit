@@ -1,0 +1,12 @@
+{
+  "title": "A rainy afternoon",
+  "story": [
+    "We are looking for somewhere dry to spend the afternoon.",
+    "The science museum is only two stops away."
+  ],
+  "words": ["shelter", "admission", "a return ticket"],
+  "dialogue": [
+    {"question": "Where would you go on a rainy day?", "reply": "I would visit the museum because I enjoy hands-on exhibits."},
+    {"question": "How would you get there?", "reply": "I would take the train and walk from the station."}
+  ]
+}

@@ -1,0 +1,42 @@
+<svg width="1000" height="304" viewBox="0 0 1000 304" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Speak Practice Kit · 城市出行口语练习</title>
+  <desc id="description">虚构练习的面板示意图。初始暂停，支持进度查询、继续、暂停与收起。</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0.5">
+      <stop stop-color="#10203e"/><stop offset="1" stop-color="#233f78"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#cddfff" opacity=".15"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="304" rx="19" fill="url(#sky)"/>
+  <rect x="444" width="556" height="304" rx="19" fill="url(#grid)"/>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <g stroke="#79e3c3" stroke-width="5" stroke-linecap="round">
+      <path d="M52 62v10m10-20v30m10-38v46m10-33v20m10-15v10"/>
+    </g>
+    <text x="113" y="72" font-size="15" fill="#a0eed7" font-weight="600" letter-spacing="3">LOCAL SPEECH LAB</text>
+    <text x="47" y="148" font-size="45" fill="#fff" font-weight="700" letter-spacing="-1.2">Speak Practice Kit</text>
+    <text x="51" y="193" font-size="20" fill="#dbe8ff">本地语音合成与英语口语练习</text>
+    <text x="51" y="249" font-size="16" fill="#b4cbed">Qwen3-TTS　 /　 WinMM　 /　 Edge · Chrome</text>
+    <g transform="translate(498,47)">
+      <rect y="7" width="454" height="210" rx="18" fill="#0b1937" opacity=".35"/>
+      <rect width="454" height="210" rx="18" fill="#fff" stroke="#d6deeb"/>
+      <text x="22" y="43" font-size="21" font-weight="700" fill="#182238">城市出行口语练习</text>
+      <text x="22" y="80" font-size="17" fill="#415776">已暂停</text>
+      <rect x="24" y="100" width="16" height="16" rx="3" fill="#1876ea"/>
+      <path d="m27 108 3 4 7-9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="49" y="115" font-size="17" fill="#182238">按提问匹配已准备的 AI 对话录音</text>
+      <g transform="translate(22 137)" font-size="17" text-anchor="middle">
+        <rect width="99" height="42" rx="7" fill="#f4f7ff" stroke="#becde9"/>
+        <text x="49.5" y="27" fill="#162947">只查进度</text>
+        <rect x="107" width="119" height="42" rx="7" fill="#244aa2"/>
+        <text x="166.5" y="27" fill="#fff">开始或继续</text>
+        <rect x="234" width="69" height="42" rx="7" fill="#f9faff" stroke="#e1e7f2"/>
+        <text x="268.5" y="27" fill="#94a1b7">暂停</text>
+        <rect x="311" width="69" height="42" rx="7" fill="#f4f7ff" stroke="#becde9"/>
+        <text x="345.5" y="27" fill="#162947">收起</text>
+      </g>
+    </g>
+  </g>
+</svg>

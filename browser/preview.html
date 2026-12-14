@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN" data-speak-demo>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>口语练习面板 · 本地演示</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#f2f6fc;color:#182238;font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}
+main {max-width:1040px;margin:auto;padding:6vh 5vw 300px}
+header {display:flex;gap:12px;align-items:center;padding-bottom:26px;border-bottom:1px solid #d2dfef;font-size:17px;font-weight:700}
+.logo {display:flex;align-items:center;justify-content:center;gap:3px;width:36px;height:36px;border-radius:10px;background:#244aa2}
+i {height:9px;width:3px;border-radius:3px;background:#fff} i:nth-child(2){height:19px} i:nth-child(3){height:14px}
+small {margin-left:auto;font-weight:600;color:#35645a;background:#def2ea;padding:2px 12px;border-radius:16px}
+h1 {margin:6vh 0 12px;line-height:1.27;font-size:clamp(28px,4vw,46px);letter-spacing:-.03em}
+p {max-width:560px;margin:10px 0;color:#4d5e78}
+article {max-width:500px;background:white;border:1px solid #d6deeb;border-radius:18px;padding:24px 28px;margin:30px 0}
+h2 {font-size:18px;margin:0 0 14px}
+ol {list-style:none;margin:0;padding:0;counter-reset:steps} li {counter-increment:steps;display:flex;align-items:baseline;gap:12px}
+li+li {margin-top:14px}
+li:before {content:counter(steps);flex:none;width:25px;line-height:25px;border-radius:20px;text-align:center;background:#e6edfc;color:#244aa2;font-size:14px;font-weight:700}
+@media(min-width:900px){main{padding-left:56px;padding-right:56px}article,p{width:52%}}
+</style>
+<main>
+<header><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Speak Practice Kit <small>本地演示</small></header>
+<h1>先试试练习面板</h1>
+<p>页面使用五步虚构练习。无需登录或安装模型，浏览器不会请求麦克风，也不会联系练习平台。</p>
+<article><h2>城市出行 · 雨天的行程</h2>
+<ol>
+<li><span>点击「只查进度」，看看还剩几步。</span></li>
+<li><span>点击「开始或继续」，让面板按顺序演示朗读、词句和对话。</span></li>
+<li><span>随时点击「暂停」。当前一步结束后，你可以从下一步继续。</span></li>
+<li><span>点击「收起」后，用右下角的「展开练习」恢复面板。</span></li>
+</ol></article>
+<p>刷新会重置演示。真实练习以平台保存的记录为准。</p>
+</main>
+<script src="practice-runner.js"></script>
+</html>

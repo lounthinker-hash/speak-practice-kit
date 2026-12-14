@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; media-src blob:; connect-src 'none'; base-uri 'none'">
+<title>虚拟声卡自检 · Speak Practice Kit</title>
+<style>
+body{color:#182238;background:#f2f6fc;font:16px/1.75 system-ui,sans-serif;max-width:640px;padding:10vh 20px;margin:auto}
+main{padding:24px;background:white;border-radius:16px}h1{font-size:24px;margin:0}button{font:inherit;border:0;background:#244aa2;color:white;border-radius:8px;padding:6px 12px;cursor:pointer}button:disabled{opacity:.5}audio{width:100%}code{background:#eef2ff}
+</style>
+<main><h1>虚拟声卡自检</h1>
+<p>先在浏览器中允许此页面使用麦克风。自检只选择名为 <code>CABLE Output</code> 的输入端。开始后，请在终端用 <code>speak-kit play</code> 播放一条合成样例。</p>
+<button id="begin">开始本地收音</button> <button disabled id="stop">停止</button>
+<p id="status" role="status">最多录制 15 秒。音频只保留在本页内存中。</p>
+<audio controls></audio>
+<p>为避免回声，请在录制停止后用耳机回听。关闭页面即可清除记录。</p>
+</main>
+<script src="mic-check.js"></script>
+</html>

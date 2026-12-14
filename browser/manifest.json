@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Speak Practice Kit · 口语练习面板",
+  "description": "点击后在当前练习页打开进度、朗读、词句与对话面板。默认暂停。",
+  "version": "0.1.0",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "打开口语练习面板"
+  },
+  "background": {
+    "service_worker": "activate.js"
+  }
+}

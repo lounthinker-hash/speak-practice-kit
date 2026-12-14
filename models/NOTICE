@@ -1,0 +1,18 @@
+Speak Practice Kit — synthetic adapter
+
+The demonstration adapter was trained by the Speak Practice Kit contributors.
+It modifies speaker conditioning and the last four attention blocks of
+Qwen3-TTS-12Hz-1.7B-Base using synthetic speech. The adapter contains only
+the learnt conditioning vector and low-rank tensors, not the base checkpoint.
+It is distributed under Apache License 2.0. See LICENSE-APACHE-2.0.
+
+Qwen3-TTS, Copyright 2026 Alibaba Cloud
+https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base
+
+Training and validation utterances were generated using eSpeak NG's en-us
+formant voice via espeakng-loader 0.2.4. This distribution does not include
+eSpeak NG, its voice data, the upstream neural model or a personal recording.
+https://github.com/espeak-ng/espeak-ng
+
+The demo and the browser extension are independent community tools.
+No affiliation with upstream projects or the learning platform is implied.

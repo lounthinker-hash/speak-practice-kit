@@ -1,0 +1,4 @@
+id	source	audio	start	end	use	text
+line01	reel-one	reel-one.wav	0.20	3.10	train	How long does it take to get there?
+line02	reel-one	reel-one.wav	3.40	5.60	train	We can take the bus.
+line03	reel-two	reel-two.wav	0.25	3.40	valid	Could we go after lunch?

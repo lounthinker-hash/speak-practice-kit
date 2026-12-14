@@ -1,0 +1,28 @@
+{
+  "artifact": "speak-kit-synthetic-v0.1.0.zip",
+  "training_source": "eSpeak NG formant en-us (espeakng-loader 0.2.4)",
+  "base": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "recipe": "recipe.json",
+  "device": "CPU, float32",
+  "training_clips": 8,
+  "validation_clips": 2,
+  "steps": 12,
+  "selected_step": 12,
+  "parameters": 116736,
+  "validation": {
+    "loss": "first codebook cross-entropy + 0.3 * residual cross-entropy",
+    "before": [4.56358, 2.98909, 5.2483],
+    "after": [3.91354, 2.31934, 5.314]
+  },
+  "smoke_test": {
+    "input": "Please check the map before we leave.",
+    "whisper": "Please check the map before we leave.",
+    "vosk": "please check them out before we leave",
+    "duration_seconds": 1.76,
+    "sample_rate": 24000
+  },
+  "files": {
+    "adapter.safetensors": "434269801e00f95720b5341bff0b1ec869396a6ac6942749c3988b557d5c8a88",
+    "sample.wav": "8b62dda94aed7957ed87d809ca69c7e26bb7a1286c4cbdce82d59154517cd641"
+  }
+}

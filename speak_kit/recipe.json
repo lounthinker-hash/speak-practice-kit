@@ -1,0 +1,23 @@
+{
+  "base": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "language": "English",
+  "sample_rate": 24000,
+  "rank": 4,
+  "layers": 4,
+  "projections": ["q_proj", "v_proj"],
+  "adapter_lr": 0.00013,
+  "speaker_lr_std_factor": 0.035,
+  "residual_weight": 0.3,
+  "residual_frames": 12,
+  "grad_clip": 1.0,
+  "seed": 123,
+  "epochs": 3,
+  "batch": 2,
+  "decode": {
+    "seed": 400,
+    "top_k": 30,
+    "temperature": 0.76,
+    "subtalker_top_k": 40,
+    "subtalker_temperature": 0.82
+  }
+}
